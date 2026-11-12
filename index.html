@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IMCA S6 Cyber Security</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0A1324;--card:#14243F;--line:#26406B;--ink:#EEF3FB;--soft:#A9B9D3;--mute:#7F93B3;--teal:#38D9C0;--blue:#5AA9FF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;font-family:'Inter','Segoe UI',Arial,sans-serif;color:var(--ink);background:radial-gradient(1000px 600px at 90% -10%,#16305A 0%,transparent 60%),radial-gradient(800px 500px at -10% 110%,#10304A 0%,transparent 60%),var(--bg);padding:clamp(24px,6vw,80px) clamp(16px,6vw,96px)}
+.tag{font-family:'JetBrains Mono',Consolas,monospace;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+h1{font-family:'Sora','Segoe UI',Arial,sans-serif;font-weight:800;font-size:clamp(34px,5.5vw,68px);line-height:1.05;margin:14px 0 16px;letter-spacing:-.02em}
+h1 span{background:linear-gradient(90deg,var(--teal),var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--soft);font-size:clamp(16px,1.6vw,20px);max-width:60ch;line-height:1.5}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;margin-top:40px}
+.mod{display:flex;flex-direction:column;gap:10px;padding:24px;border-radius:18px;background:linear-gradient(180deg,var(--card),#122038);border:1px solid var(--line);color:inherit;text-decoration:none;transition:transform .2s,border-color .2s}
+a.mod:hover{transform:translateY(-4px);border-color:var(--teal)}
+.num{font-family:'Sora',Arial,sans-serif;font-weight:800;font-size:40px;background:linear-gradient(135deg,var(--teal),var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1}
+.mod h2{font-family:'Sora',Arial,sans-serif;font-size:20px}
+.mod p{color:var(--soft);font-size:15px;line-height:1.5}
+.go{margin-top:auto;font-weight:600;color:var(--teal);font-size:15px}
+.soon{opacity:.5}
+.soon .go{color:var(--mute)}
+footer{margin-top:48px;color:var(--mute);font-size:13px}
+</style>
+</head>
+<body>
+  <p class="tag">IMCA-CR-6-309 · Semester 6</p>
+  <h1>Cyber Security <span>Essentials</span></h1>
+  <p class="lead">Interactive lessons with simple explanations, everyday examples and animations. Choose a module to start.</p>
+  <div class="grid">
+    <a class="mod" href="Module1_Digital_Security_Fundamentals.html">
+      <div class="num">01</div>
+      <h2>Digital Security Fundamentals</h2>
+      <p>CIA triad, malware, identity and access, server security, the Web and HTTP.</p>
+      <span class="go">Open lesson →</span>
+    </a>
+    <div class="mod soon"><div class="num">02</div><h2>Cyber-attacks and data security</h2><p>Application security, operations security, data privacy and breaches.</p><span class="go">Coming soon</span></div>
+    <div class="mod soon"><div class="num">03</div><h2>Compliance and web attacks</h2><p>Computer ethics and the OWASP Top 10: SQL injection, XSS, DoS and more.</p><span class="go">Coming soon</span></div>
+    <div class="mod soon"><div class="num">04</div><h2>Hash functions and signatures</h2><p>Hashes, MAC, HMAC, CMAC and digital signatures.</p><span class="go">Coming soon</span></div>
+    <div class="mod soon"><div class="num">05</div><h2>Firewalls and intrusion detection</h2><p>Firewalls, proxies, NAT, Snort, honeypots and log management.</p><span class="go">Coming soon</span></div>
+  </div>
+  <footer>Use the arrow keys or Space to move through a lesson.</footer>
+</body>
+</html>
